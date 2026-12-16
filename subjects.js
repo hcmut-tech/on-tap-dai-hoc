@@ -44,7 +44,7 @@ const subjects = {
       ["Cố kết", "Bấc thấm đứng kết hợp gia tải trước giúp nước lỗ rỗng thoát nhanh chủ yếu nhờ cơ chế nào?", "Rút ngắn đường thoát nước trong đất", "Tăng chiều dài đường thoát nước", "Chuyển mọi tải đứng sang cọc", "Triệt tiêu tải trọng gia tải", "Nước trong đất đi ngang một đoạn ngắn tới bấc rồi thoát dọc theo bấc. Áp lực nước lỗ rỗng dư tiêu tán nhanh hơn."] ]
   },
   "be-tong-cot-thep": {
-    name: "Kết cấu bê tông cốt thép", accent: "#666ca1", topics: "Tiết diện dầm · Chiều cao làm việc · Cốt dọc và cốt đai",
+    name: "Kết cấu bê tông cốt thép", accent: "#666ca1", topics: "Tự luận · Dầm chịu uốn và cắt · Cột nén lệch tâm",
     guides: [
       ["Từ hình tiết diện đến chiều cao làm việc", "Dầm chữ nhật cao h = 500 mm chịu mômen võng. Lớp bảo vệ đến mặt ngoài đai 25 mm, đai Ø8, cốt kéo một hàng Ø20.",
        "Vẽ hình chữ nhật, mép nén ở trên và hàng cốt kéo ở dưới. Đánh dấu tâm cốt kéo.",

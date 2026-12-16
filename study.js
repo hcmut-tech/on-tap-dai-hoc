@@ -29,13 +29,14 @@ function catalog() {
     ["co-hoc-dat/", "Cơ học đất", "Chương 4–7 · Lún và cố kết, sức chịu tải, mái dốc và tường chắn", "#246549"],
     ...Object.entries(subjects).map(([id, s]) => ["#" + id, s.name, s.topics, s.accent])
   ];
-  main.innerHTML = `<section class="intro"><h1>Chọn môn ôn tập</h1><p>Luyện trắc nghiệm, xem lời giải và làm lại câu sai.</p></section>
+  main.innerHTML = `<section class="intro"><h1>Chọn môn ôn tập</h1><p>Chọn môn để mở đề luyện tập và lời giải.</p></section>
     <div class="grid">${cards.map(([url, title, topics, color]) =>
       `<a class="tile" style="--accent:${color}" href="${url}"><h2>${escapeText(title)}</h2><p class="sub">${escapeText(topics)}</p><b>Vào học →</b></a>`).join("")}</div>`;
 }
 
 function home() {
   quiz = null;
+  if (key === "be-tong-cot-thep") return writtenCourse();
   main.innerHTML = `<section class="intro"><a href="./">← Các môn</a><h1>${escapeText(course.name)}</h1><p>${escapeText(course.topics)}</p></section>
     <section class="panel"><h2>Luyện trắc nghiệm</h2><p>${course.questions.length} câu. Mỗi câu có lời giải sau khi bạn chọn đáp án.</p>
     <div class="actions"><button class="primary" data-do="start">Làm bài</button>
@@ -43,6 +44,47 @@ function home() {
     ${course.guides.length ? "<h2>Cách giải bài tập</h2>" : ""}${course.guides.map(([title, prompt, ...steps]) =>
       `<details><summary>${title}</summary><p>${prompt}</p><ol>${steps.map(s => `<li>${s}</li>`).join("")}</ol></details>`).join("")}
     ${course.resource ? `<a class="button" href="${course.resource}" target="_blank" rel="noopener">Mở thư mục bài tập Nền móng ↗</a>` : ""}`;
+}
+
+function writtenCourse() {
+  const papers = window.STUDY_UPDATES?.writtenConcrete ?? [];
+  const steps = items => `<ol>${items.map(s => `<li>${escapeText(s)}</li>`).join("")}</ol>`;
+  main.innerHTML = `<section class="intro"><a href="./">← Các môn</a><h1>${escapeText(course.name)}</h1>
+    <p>Giải từng ý trên giấy, sau đó mở lời giải để đối chiếu phép tính và hình vẽ.</p></section>
+    ${papers.map(p => `<article><h2>${escapeText(p.title)}</h2><p>${escapeText(p.note)}</p>
+      ${p.problems.map((problem, problemIndex) => `<section class="panel"><h3>${escapeText(problem.title)}</h3>
+        ${problem.givens.map(s => `<p>${escapeText(s)}</p>`).join("")}
+        ${problem.parts.map((part, partIndex) => `<section><h4>${escapeText(part.title)}</h4><p>${escapeText(part.task)}</p>
+          <details><summary>Xem lời giải từng bước</summary>${steps(part.steps)}${examFigure(p.id, problemIndex, partIndex)}</details></section>`).join("")}</section>`).join("")}</article>`).join("")}
+    <h2>Bài tập cơ bản</h2>${course.guides.map(([title, prompt, ...solution]) =>
+      `<section class="panel"><h3>${escapeText(title)}</h3><p>${escapeText(prompt)}</p><details><summary>Xem lời giải từng bước</summary>${steps(solution)}</details></section>`).join("")}`;
+}
+
+function examFigure(id, problem, part) {
+  if (id !== "ci2139-hk1-2025-2026-01") return "";
+  if (problem === 0 && part === 2) {
+    const ties = Array.from({length: 41}, (_, i) =>
+      `<path d="M${28 + i * 8.6} 65v32" stroke="#548479"/>`).join("");
+    return `<svg viewBox="0 0 410 157" role="img" aria-label="Mặt cắt dọc dầm, tải giữa nhịp và đai đều">
+      <rect x="24" y="60" width="352" height="42" fill="#f4f1e7" stroke="#34554a"/>
+      ${ties}<path d="M25 65h350 M25 97h350" stroke="#944b31" stroke-width="2"/>
+      <path d="M200 22v33m-5-8 5 8 5-8 M25 113l6-10 6 10z M364 113l6-10 6 10z" fill="none" stroke="currentColor"/>
+      <g fill="currentColor" font-size="13"><text x="211" y="35">63 kN</text><text x="110" y="131">8.000 mm · Ø8@200</text>
+      <text x="24" y="151">Đai đầu cách mép gối 50 mm · Hình minh họa</text></g></svg>`;
+  }
+  if (problem !== 1 || part !== 2) return "";
+  const x = m => 55 + 1.4 * m;
+  const y = n => 252 - .085 * n;
+  const points = [[0,2504],[139.2,1641],[203.9,906],[164.8,386.5],[95.1,0],[0,-563]];
+  return `<svg viewBox="0 0 422 322" role="img" aria-label="Đường bao M–N và điểm kiểm tra tại M bằng 37 kN·m và N bằng 2200 kN">
+    <g stroke="currentColor" fill="none"><path d="M55 19v289 M46 252h337"/>
+    <polyline stroke="#21644e" stroke-width="2.5" points="${points.map(([m,n]) => x(m)+","+y(n)).join(" ")}"/>
+    <path stroke-dasharray="3 3" d="M55 ${y(2200)}H${x(49.1)}"/></g>
+    <g font-size="12" fill="currentColor"><text x="8" y="18">N (kN)</text><text x="349" y="276">M (kN·m)</text>
+    ${[0,500,1000,1500,2000,2500,-500].map(n => `<text x="48" text-anchor="end" y="${y(n)+4}">${n}</text>`).join("")}
+    ${[50,100,150,200].map(m => `<text x="${x(m)}" text-anchor="middle" y="273">${m}</text>`).join("")}
+    ${points.map(([m,n], i) => `<circle cx="${x(m)}" cy="${y(n)}" r="3"/><text x="${x(m)+7}" y="${y(n)-4}">${i === 5 ? 6 : i}</text>`).join("")}
+    <circle cx="${x(37)}" cy="${y(2200)}" r="4" fill="#a74325"/><text x="${x(49.1)+8}" y="${y(2200)+3}">(37; 2.200)</text></g></svg>`;
 }
 
 function renderQuestion() {

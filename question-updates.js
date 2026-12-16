@@ -1,198 +1,93 @@
 window.STUDY_UPDATES = {
-  "subjects": {
-    "be-tong-cot-thep": {
-      "questions": [
-        [
-          "CI2139 đề 01 · 1.1 · Dầm chịu uốn",
-          "Dầm đơn giản nhịp 8 m chịu một lực tính toán 63 kN ở giữa nhịp. Cặp (|Q|max; Mmax) bằng bao nhiêu?",
-          "31,5 kN và 126 kN·m",
-          "63 kN và 126 kN·m",
-          "31,5 kN và 252 kN·m",
-          "63 kN và 504 kN·m",
-          "Do đối xứng, mỗi gối chịu 63/2 = 31,5 kN. Cắt tại giữa nhịp, M = 31,5 × 4 = 126 kN·m."
-        ],
-        [
-          "CI2139 đề 01 · 1.1 · Dầm chịu uốn",
-          "Dầm cao 600 mm. Lớp bảo vệ đến mặt ngoài đai là 25 mm, đai Ø8, thép kéo một hàng 3Ø20 và thép nén một hàng 2Ø16. Cặp (h₀; a′) bằng bao nhiêu?",
-          "557 mm và 41 mm",
-          "575 mm và 25 mm",
-          "557 mm và 43 mm",
-          "559 mm và 41 mm",
-          "Tâm thép kéo cách đáy 25 + 8 + 10 = 43 mm, nên h₀ = 600 − 43 = 557 mm. Tâm thép nén cách mép trên a′ = 25 + 8 + 8 = 41 mm."
-        ],
-        [
-          "CI2139 đề 01 · 1.1 · Dầm chịu uốn",
-          "Giả sử cả hai lớp thép đều chảy. Cho Aₛ = 942,5 mm², A′ₛ = 402,1 mm², Rₛ = Rₛ꜀ = 350 MPa, Rᵦ = 14,5 MPa và b = 300 mm. Chiều cao khối nén x sơ bộ bằng bao nhiêu?",
-          "43,5 mm",
-          "108,2 mm",
-          "65,6 mm",
-          "75,8 mm",
-          "Cân bằng lực cho Rᵦbx = RₛAₛ − Rₛ꜀A′ₛ. Thay số được x = 350(942,5 − 402,1)/(14,5 × 300) ≈ 43,5 mm. Cần kiểm tra lại giả thiết chảy."
-        ],
-        [
-          "CI2139 đề 01 · 1.1 · Dầm chịu uốn",
-          "Trong mô hình của đề, thép kéo chảy khi x ≤ 296,9 mm, thép nén chảy khi x ≥ 65,6 mm. Nghiệm sơ bộ x = 43,5 mm dẫn đến bước nào?",
-          "Giữ giả thiết thép kéo chảy và tính lại ứng suất thép nén",
-          "Bỏ qua toàn bộ thép kéo",
-          "Lấy cả hai lớp thép đều chảy",
-          "Giữ thép nén chảy và giảm ứng suất thép kéo",
-          "43,5 nhỏ hơn cả hai mốc. Điều kiện thép kéo thỏa, điều kiện thép nén chưa thỏa. Phải giải lại cân bằng lực với ứng suất thép nén phụ thuộc biến dạng."
-        ],
-        [
-          "CI2139 đề 01 · 1.1 · Dầm chịu uốn",
-          "Sau khi giải lại cân bằng lực được x = 51,97 mm. Dùng σₛ꜀ = 700(1 − 32,8/x) MPa. Ứng suất thép nén bằng bao nhiêu?",
-          "258 MPa",
-          "350 MPa",
-          "442 MPa",
-          "700 MPa",
-          "Thay x vào công thức được 700(1 − 32,8/51,97) ≈ 258 MPa, thấp hơn giới hạn 350 MPa nên phù hợp với giả thiết thép nén chưa chảy."
-        ],
-        [
-          "CI2139 đề 01 · 1.1 · Dầm chịu uốn",
-          "Dầm có khối nén bê tông Rᵦbx với Rᵦ = 14,5 MPa, b = 300 mm, x = 51,97 mm. Thép nén có σₛ꜀ = 258,2 MPa và A′ₛ = 402,1 mm². Với h₀ = 557 mm, a′ = 41 mm, mômen kháng uốn gần nhất là bao nhiêu?",
-          "173,6 kN·m",
-          "120,0 kN·m",
-          "53,6 kN·m",
-          "126,0 kN·m",
-          "Lấy mômen quanh cốt kéo. Bê tông đóng góp Rᵦbx(h₀ − x/2) ≈ 120,0 kN·m. Thép nén đóng góp σₛ꜀A′ₛ(h₀ − a′) ≈ 53,6 kN·m. Tổng 173,6 lớn hơn mômen tác dụng 126 kN·m."
-        ],
-        [
-          "CI2139 đề 01 · 1.2 · Tiết diện chữ T",
-          "Ở giữa nhịp dầm đơn giản chịu tải hướng xuống, sàn phía trên đổ toàn khối với dầm. Vì sao có thể kể cánh chữ T vào khả năng chịu uốn?",
-          "Mômen dương làm phần sàn liên kết với dầm chịu nén",
-          "Mômen dương làm toàn bộ sàn chịu kéo",
-          "Bề rộng cánh luôn bằng toàn bộ sàn",
-          "Thép đai trong dầm chịu toàn bộ mômen",
-          "Dầm võng xuống làm thớ trên bị nén. Trong bề rộng hữu hiệu, bê tông bản sàn cùng chịu nén với sườn dầm."
-        ],
-        [
-          "CI2139 đề 01 · 1.2 · Tiết diện chữ T",
-          "Cánh chữ T hữu hiệu rộng 1.200 mm, sườn rộng 300 mm và nằm giữa cánh. Cánh nhô ra mỗi bên bao nhiêu?",
-          "450 mm",
-          "900 mm",
-          "600 mm",
-          "150 mm",
-          "Trừ chiều rộng sườn được 1.200 − 300 = 900 mm. Hai phần nhô đối xứng nên mỗi bên rộng 450 mm."
-        ],
-        [
-          "CI2139 đề 01 · 1.2 · Tiết diện chữ T",
-          "Bỏ qua thép phía trên khi tính gần đúng. Với lực kéo 329,9 kN, Rᵦ = 14,5 MPa, cánh hữu hiệu rộng 1.200 mm và dày 100 mm, khối ứng suất nén nằm ở đâu?",
-          "Nằm trọn trong cánh, x ≈ 19 mm",
-          "Chiếm hết cánh, x = 100 mm",
-          "Chỉ tồn tại trong sườn rộng 300 mm",
-          "Lấn xuống sườn, x ≈ 190 mm",
-          "Thử tính x = 329.900/(14,5 × 1.200) ≈ 19 mm. Vì x < 100 mm nên giả thiết dùng toàn bộ bề rộng cánh cho khối nén là phù hợp."
-        ],
-        [
-          "CI2139 đề 01 · 1.3 · Chịu cắt và bố trí đai",
-          "Dầm có Rᵦₜ = 1,05 MPa, b = 300 mm, h₀ = 557 mm. Theo biểu thức Qᵦ,min = 0,5Rᵦₜbh₀ của bài tập, kết luận nào đúng khi |Q| = 31,5 kN?",
-          "Qᵦ,min ≈ 87,7 kN, lớn hơn lực cắt tác dụng",
-          "Qᵦ,min ≈ 8,77 kN, nhỏ hơn lực cắt tác dụng",
-          "Qᵦ,min ≈ 31,5 kN, đúng bằng lực cắt",
-          "Qᵦ,min ≈ 877 kN, nhỏ hơn lực cắt tác dụng",
-          "0,5 × 1,05 × 300 × 557 = 87.728 N ≈ 87,7 kN. Riêng phần bê tông đã đủ theo phép kiểm tra này, vẫn xét các điều kiện cấu tạo đai."
-        ],
-        [
-          "CI2139 đề 01 · 1.3 · Chịu cắt và bố trí đai",
-          "Đai kín Ø8 hai nhánh, bước 200 mm, Rₛw = 210 MPa. Cường độ cốt đai phân bố qₛw bằng bao nhiêu?",
-          "105,6 N/mm",
-          "52,8 N/mm",
-          "211,2 N/mm",
-          "21.100 N/mm",
-          "Aₛw = 2π × 8²/4 ≈ 100,53 mm². qₛw = 210 × 100,53/200 ≈ 105,6 N/mm."
-        ],
-        [
-          "CI2139 đề 01 · 1.3 · Chịu cắt và bố trí đai",
-          "Khi vẽ mặt cắt dọc dầm 8 m, bước đai 200 mm đã thỏa điều kiện chịu cắt và cấu tạo trên toàn nhịp. Đề cho đai Ø8 và đai đầu cách mép gối 50 mm. Ghi chú nào thể hiện đúng phương án?",
-          "Đai Ø8 bước 200 mm suốt nhịp, ghi kích thước 50 mm từ mép gối đến đai đầu",
-          "Đặt đai đầu cách tim gối 200 mm, các đai khác tùy chọn",
-          "Ghi 8 đai đường kính 200 mm ở hai đầu",
-          "Bỏ đai ở giữa nhịp vì lực cắt nhỏ",
-          "Ký hiệu Ø8@200 cho biết đường kính và bước đai. Trên hình chiếu dọc ghi phạm vi bố trí, kích thước đến đai đầu và mặt cắt ngang thể hiện đai kín hai nhánh."
-        ],
-        [
-          "CI2139 đề 01 · 2.1 · Cột nén lệch tâm",
-          "Cột trong khung siêu tĩnh chịu M = 25 kN·m và N = 2.200 kN. Độ lệch tâm ngẫu nhiên eₐ = 15 mm. Theo e₀ = max(M/N, eₐ), e₀ bằng bao nhiêu?",
-          "15 mm",
-          "11,4 mm",
-          "26,4 mm",
-          "3,6 mm",
-          "e₁ = 25/2.200 m ≈ 11,4 mm. So sánh hai độ lệch tâm theo cùng đơn vị rồi lấy giá trị lớn hơn là 15 mm."
-        ],
-        [
-          "CI2139 đề 01 · 2.1 · Cột nén lệch tâm",
-          "Cột cao tiết diện h = 450 mm theo phương uốn. Tâm lớp thép phía xa cách mép tương ứng a = 56 mm. Với η = 1,10 và e₀ = 15 mm, khoảng cách từ lực nén đến tâm lớp thép phía xa là bao nhiêu?",
-          "185,5 mm",
-          "16,5 mm",
-          "169 mm",
-          "241,5 mm",
-          "Độ lệch tâm tính từ trọng tâm tiết diện sau khuếch đại là 1,10 × 15 = 16,5 mm. Cộng khoảng cách từ trọng tâm tới thép 450/2 − 56 = 169 mm, được 185,5 mm."
-        ],
-        [
-          "CI2139 đề 01 · 2.1 · Cột nén lệch tâm",
-          "Từ cân bằng lực của cột có x = 385,5 mm, h₀ = 394 mm và ξᴿ = 0,533. Theo tiêu chí x so với ξᴿh₀, cột thuộc trường hợp nào?",
-          "Nén lệch tâm bé",
-          "Đúng trạng thái cân bằng",
-          "Uốn thuần túy",
-          "Nén lệch tâm lớn",
-          "xᴿ = 0,533 × 394 ≈ 210 mm. Vì x = 385,5 mm lớn hơn xᴿ, vùng nén sâu và cột thuộc trường hợp nén lệch tâm bé."
-        ],
-        [
-          "CI2139 đề 01 · 2.2 · Biểu đồ tương tác N–M",
-          "Cột có tiết diện và cốt thép đối xứng. Theo mô hình của đề, khi nén đúng tâm, bê tông chịu 1.941,2 kN và hai lớp thép mỗi lớp chịu 281,5 kN. Trên trục ngang M và trục đứng N, điểm nén đúng tâm là điểm nào?",
-          "(0 kN·m; 2.504,2 kN)",
-          "(0 kN·m; 1.941,2 kN)",
-          "(2.504,2 kN·m; 0 kN)",
-          "(95,1 kN·m; 0 kN)",
-          "Cộng các lực nén: N = 1.941,2 + 2 × 281,5 = 2.504,2 kN. Các mômen quanh trọng tâm triệt tiêu vì đối xứng."
-        ],
-        [
-          "CI2139 đề 01 · 2.2 · Biểu đồ tương tác N–M",
-          "Ở điểm cân bằng của biểu đồ, khối nén bê tông chịu 905,9 kN, cao 210 mm trong cột cao 450 mm. Hai lớp thép có lực bằng nhau 281,5 kN, một kéo một nén, mỗi lớp cách trọng tâm 169 mm. Tọa độ (M; N) gần nhất là bao nhiêu?",
-          "(203,9 kN·m; 905,9 kN)",
-          "(108,7 kN·m; 905,9 kN)",
-          "(203,9 kN·m; 1.468,9 kN)",
-          "(95,1 kN·m; 0 kN)",
-          "Hai lực thép triệt tiêu khi cộng lực dọc, nên N = 905,9 kN. Khi lấy mômen, hai lực thép cùng chiều quay. M = 905,9 × (0,450 − 0,210)/2 + 2 × 281,5 × 0,169 ≈ 203,9 kN·m."
-        ],
-        [
-          "CI2139 đề 01 · 2.2 · Biểu đồ tương tác N–M",
-          "Trên biểu đồ tương tác của cột, điểm uốn thuần túy được tính gần đúng với lực kéo thép 281,5 kN và cánh tay đòn 338 mm. Tọa độ (M; N) là bao nhiêu?",
-          "(95,1 kN·m; 0 kN)",
-          "(47,6 kN·m; 0 kN)",
-          "(95,1 kN·m; 281,5 kN)",
-          "(0 kN·m; 281,5 kN)",
-          "Uốn thuần túy có tổng lực dọc bằng 0. Cặp nội lực tạo M ≈ 281,5 × 0,338 = 95,1 kN·m."
-        ],
-        [
-          "CI2139 đề 01 · 2.3 · Uốn dọc và kiểm tra cột",
-          "Cho Ncr = 20.477 kN và N = 2.200 kN. Hệ số khuếch đại mômen η = 1/(1 − N/Ncr) gần nhất là bao nhiêu?",
-          "1,12",
-          "0,89",
-          "1,01",
-          "9,31",
-          "N/Ncr ≈ 0,1074. Từ đó η ≈ 1/(1 − 0,1074) ≈ 1,12."
-        ],
-        [
-          "CI2139 đề 01 · 2.3 · Uốn dọc và kiểm tra cột",
-          "Khi chấm điểm kiểm tra lên biểu đồ tương tác, cột chịu N = 2.200 kN, e₀ = 15 mm và η = 1,12. Mômen kiểm tra M* bằng bao nhiêu?",
-          "37,0 kN·m",
-          "33,0 kN·m",
-          "25,0 kN·m",
-          "408,8 kN·m",
-          "Lấy mômen quanh trọng tâm tiết diện: M* = Nηe₀ = 2.200 × 1,12 × 0,015 = 36,96 kN·m. Khoảng cách đến tâm cốt thép dùng cho phương trình mômen khác."
-        ],
-        [
-          "CI2139 đề 01 · 2.3 · Uốn dọc và kiểm tra cột",
-          "Trên đường bao tuyến tính nối (M; N) = (0; 2.504,2) và (139,2; 1.641,2), đơn vị là kN·m và kN. Ở N = 2.200 kN, điểm có M* = 37,0 kN·m nằm ở đâu?",
-          "Bên trong đường bao, do Mgh ≈ 49,1 kN·m",
-          "Trên đường bao vì N nằm giữa hai tung độ",
-          "Bên ngoài đường bao vì M* khác 0",
-          "Bên ngoài đường bao, do Mgh ≈ 30,4 kN·m",
-          "Nội suy theo lực dọc: Mgh = 139,2 × (2.504,2 − 2.200)/(2.504,2 − 1.641,2) ≈ 49,1 kN·m. Tại cùng N, mômen 37,0 nhỏ hơn giới hạn này."
-        ]
+  "subjects": {},
+  "soil": [],
+  "writtenConcrete": [
+    {
+      "id": "ci2139-hk1-2025-2026-01",
+      "title": "CI2139 · Đề cuối kỳ mã 01",
+      "note": "90 phút · 2 câu · 10 điểm. Đề luyện được diễn đạt lại từ tài liệu học kỳ 1 năm học 2025–2026.",
+      "problems": [
+        {
+          "title": "Câu 1 · Dầm bê tông cốt thép (5 điểm)",
+          "givens": [
+            "Dầm đơn giản nhịp 8 m, chịu một lực 63 kN hướng xuống ở giữa nhịp. Tải đã kể trọng lượng bản thân. Tiết diện sườn b × h = 300 × 600 mm. Bản sàn trên đổ liền khối, cánh hữu hiệu rộng 1.200 mm và dày 100 mm.",
+            "Thép kéo một hàng 3Ø20, thép nén một hàng 2Ø16, cốt giá 2Ø12, đai kín Ø8 hai nhánh bước 200 mm. Lớp bảo vệ đến mặt ngoài đai 25 mm. Lấy Rᵦ = 14,5 MPa, Rᵦₜ = 1,05 MPa, Rₛ = Rₛ꜀ = 350 MPa, Rₛw = 210 MPa, Eₛ = 200.000 MPa và ξᴿ = 0,533."
+          ],
+          "parts": [
+            {
+              "title": "1.1 · Kiểm tra uốn tiết diện chữ nhật (2 điểm)",
+              "task": "Tính mômen giữa nhịp và kiểm tra khả năng chịu uốn của tiết diện cốt kép. Kiểm tra giả thiết về ứng suất thép nén.",
+              "steps": [
+                "Vẽ hai phản lực đứng cùng hướng lên. Do đối xứng, mỗi phản lực bằng 63/2 = 31,5 kN. Mômen giữa nhịp M = 31,5 × 4 = 126 kN·m.",
+                "Tính Aₛ = 3π20²/4 = 942,5 mm² và A′ₛ = 2π16²/4 = 402,1 mm². Từ đáy tới tâm cốt kéo a = 25 + 8 + 10 = 43 mm. Từ mép trên tới tâm cốt nén a′ = 25 + 8 + 8 = 41 mm. Chiều cao làm việc h₀ = 600 − 43 = 557 mm.",
+                "Giả sử cả hai lớp thép chảy. Cân bằng lực cho x = 350(942,5 − 402,1)/(14,5 × 300) = 43,5 mm. So với xᴿ = 0,533 × 557 ≈ 297 mm và x′ᴿ = 1,6 × 41 = 65,6 mm, điều kiện chảy của thép kéo thỏa, của thép nén chưa thỏa.",
+                "Theo mô hình biến dạng của bài, σₛ꜀ = 700(1 − 32,8/x) MPa. Thay vào 14,5 × 300x + 402,1σₛ꜀ = 350 × 942,5. Lấy nghiệm dương được x ≈ 52,0 mm, σₛ꜀ ≈ 258 MPa.",
+                "Lấy mômen quanh tâm thép kéo. Mᵤ = Rᵦbx(h₀ − x/2) + σₛ꜀A′ₛ(h₀ − a′) ≈ (120,0 + 53,6) × 10⁶ N·mm = 173,6 kN·m. Vì 126 < 173,6, dầm đạt điều kiện uốn của bài. Kiểm tra thêm μ = 942,5/(300 × 557) ≈ 0,56% và bước đai 200 mm ≤ 15 × 16 = 240 mm."
+              ]
+            },
+            {
+              "title": "1.2 · Xét sự làm việc của bản sàn (1 điểm)",
+              "task": "Giải thích vì sao được tính dầm chữ T tại giữa nhịp. Xác định vùng nén nằm trong cánh hay lấn xuống sườn.",
+              "steps": [
+                "Vẽ sườn dầm ở giữa bản. Mômen võng giữa nhịp làm mép trên chịu nén nên bản sàn toàn khối tham gia chịu nén. Bề rộng hiệu dụng đề cho là 1.200 mm. Mỗi bên nhô (1.200 − 300)/2 = 450 mm, nhỏ hơn L/6 ≈ 1.333 mm.",
+                "Khả năng chịu nén của toàn cánh theo khối ứng suất chữ nhật là 14,5 × 1.200 × 100 = 1.740 kN. Lực kéo của 3Ø20 khi chảy chỉ khoảng 329,9 kN.",
+                "Bỏ qua lớp thép trên trong phép kiểm tra gần đúng, x = 329.900/(14,5 × 1.200) ≈ 19 mm < 100 mm. Khối nén nằm trong cánh. Trên hình tiết diện, tô dải nén ở mép trên; mômen kháng uốn gần đúng là 329,9 × (0,557 − 0,019/2) ≈ 180,6 kN·m."
+              ]
+            },
+            {
+              "title": "1.3 · Kiểm tra cắt và vẽ bố trí đai (2 điểm)",
+              "task": "Kiểm tra dải bê tông nghiêng, tiết diện nghiêng và bước đai. Vẽ mặt cắt dọc kèm mặt cắt ngang.",
+              "steps": [
+                "Trên mỗi nửa nhịp, |Q| = 31,5 kN. Giới hạn dải nghiêng Q* = 0,3Rᵦbh₀ ≈ 727 kN. Riêng bê tông có Qᵦ,min = 0,5Rᵦₜbh₀ ≈ 87,7 kN. Cả hai giới hạn đều lớn hơn 31,5 kN.",
+                "Tính hai nhánh đai Aₛw = 2π8²/4 ≈ 100,5 mm². Lực đai trên đơn vị chiều dài qₛw = 210 × 100,5/200 ≈ 105,6 N/mm, lớn hơn mức 0,25 × 1,05 × 300 ≈ 78,8 N/mm.",
+                "Theo cách xét tiết diện nghiêng của đề, C₁ = √(2Rᵦₜbh₀²/qₛw) ≈ 1.361 mm > 2h₀; khoảng cách tải tới gối là 4.000 mm > 3h₀. So hai giá trị Qᵤ(0) ≈ 438,6 kN và Qᵤ(3h₀) = 87,7 + 1,5 × 105,6 × 557/1.000 ≈ 175,9 kN. Lấy giá trị nhỏ hơn, vẫn lớn hơn |Q|.",
+                "Kiểm tra bố trí theo các giới hạn dùng trong bài: 0,5h₀ ≈ 279 mm ở đoạn gần gối, 0,75h₀ ≈ 418 mm ở đoạn giữa, và 15Ø16 = 240 mm để giữ cốt nén. Bước 200 mm thỏa các giới hạn này.",
+                "Vẽ hai gối cách nhau 8.000 mm, mũi tên 63 kN ở giữa nhịp. Trên hình chiếu dọc, vẽ 3Ø20 phía dưới, 2Ø16 phía trên, đánh dấu đai đầu cách mép gối 50 mm và ghi Ø8@200 suốt nhịp. Bên cạnh, vẽ mặt cắt 300 × 600 mm với đai kín ôm các thanh dọc và ghi 2Ø12 cốt giá."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Câu 2 · Cột nén lệch tâm (5 điểm)",
+          "givens": [
+            "Cột khung siêu tĩnh, tiết diện b × h = 350 × 450 mm, uốn theo chiều cao h = 450 mm. Hai mặt đối diện mỗi mặt có 4Ø16. Đai Ø8, lớp bảo vệ đến mặt đai 40 mm. Chiều dài tính toán 3.500 mm.",
+            "N = 2.200 kN, M = 25 kN·m. Phần dài hạn có Nₗ = 880 kN, Mₗ = 10 kN·m. Lấy γᵦ₃Rᵦ = 12,325 MPa, Rₛ = Rₛ꜀ = 350 MPa, Eᵦ = 30.000 MPa, Eₛ = 200.000 MPa và ξᴿ = 0,533."
+          ],
+          "parts": [
+            {
+              "title": "2.1 · Phân loại lệch tâm (1,5 điểm)",
+              "task": "Với η = 1,10, tìm độ lệch tâm tính toán và chiều cao vùng nén của cột. Kết luận dạng nén lệch tâm.",
+              "steps": [
+                "Mỗi lớp có Aₛ = A′ₛ ≈ 804,2 mm². a = a′ = 40 + 8 + 16/2 = 56 mm, h₀ = 394 mm, khoảng cách từ trọng tâm đến mỗi lớp thép z = 225 − 56 = 169 mm.",
+                "Tính e₁ = M/N ≈ 11,4 mm và eₐ = max(3.500/600, 450/30, 10) = 15 mm. Với khung siêu tĩnh lấy e₀ = max(e₁, eₐ) = 15 mm. Từ lực nén đến tâm thép phía xa, e = 1,10 × 15 + 169 = 185,5 mm.",
+                "Thử cân bằng với hai lớp thép đều chảy cho x sơ bộ ≈ 2.200.000/(12,325 × 350) = 510 mm, vượt xᴿ ≈ 210 mm. Giải lại cân bằng cho trường hợp lệch tâm bé. Lấy kéo dương ở lớp thép xa, σₛ = 350[2(1 − x/394)/(1 − 0,533) − 1].",
+                "Thay vào 2.200.000 = 12,325 × 350x + 350 × 804,2 − σₛ × 804,2. Giải được x ≈ 385,5 mm và σₛ ≈ −318 MPa. Vì x > xᴿ nên cột nén lệch tâm bé, thép phía xa cũng chịu nén."
+              ]
+            },
+            {
+              "title": "2.2 · Dựng biểu đồ tương tác (2,5 điểm)",
+              "task": "Tính ít nhất năm điểm đặc trưng. Vẽ trục M nằm ngang (kN·m), N thẳng đứng (kN), quy ước nén dương.",
+              "steps": [
+                "Đặt Fᵦ = 12,325 × 350x (N). Lấy mômen quanh trọng tâm tiết diện, cánh tay đòn của Fᵦ là (450 − x)/2 mm. Mỗi lớp thép khi chảy có lực khoảng 281,5 kN và tạo mômen 281,5 × 0,169 ≈ 47,6 kN·m.",
+                "Điểm 0, nén đúng tâm: M = 0 do đối xứng. N ≈ 12,325 × 350 × 450/1.000 + 2 × 281,5 ≈ 2.504 kN. Điểm 1, x = 0,8h₀ = 315,2 mm: thép phía xa có ứng suất bằng 0; N ≈ 1.641 kN, M ≈ 47,6 + 1.359,7 × (0,450 − 0,3152)/2 = 139,2 kN·m.",
+                "Điểm 2, x = ξᴿh₀ ≈ 210 mm: lực kéo và lực nén của hai lớp thép bằng nhau nên N ≈ Fᵦ ≈ 906 kN. M ≈ 906 × (0,450 − 0,210)/2 + 2 × 47,6 ≈ 204 kN·m.",
+                "Điểm 3, x = 1,6a′ = 89,6 mm: tính tương tự được (M, N) ≈ (164,8; 386,5). Điểm 4 ứng với uốn thuần túy: N = 0 và M ≈ 281,5 × (0,394 − 0,056) = 95,1 kN·m.",
+                "Chọn thang ngang 50 kN·m mỗi vạch, thang đứng 500 kN mỗi vạch. Chấm lần lượt (0; 2.504), (139,2; 1.641), (203,9; 906), (164,8; 386,5), (95,1; 0). Nối theo thứ tự 0–1–2–3–4. Có thể kéo dài đến điểm kéo đúng tâm (0; −563)."
+              ]
+            },
+            {
+              "title": "2.3 · Kể uốn dọc và kiểm tra trên biểu đồ (1 điểm)",
+              "task": "Tính lại hệ số η bằng độ cứng của cột. Kiểm tra điểm nội lực tại N = 2.200 kN trên đường bao vừa dựng.",
+              "steps": [
+                "Lấy δₑ = max(15/450, 0,15) = 0,15. Vì nội lực dài hạn trong đề bằng 40% tổng nội lực, φₗ = 1,4. Hệ số kᵦ = 0,15/[1,4(0,3 + 0,15)] ≈ 0,238.",
+                "Tính Iᵦ = 350 × 450³/12 ≈ 2,658 × 10⁹ mm⁴ và Iₛ ≈ 2 × 804,2 × 169² ≈ 45,94 × 10⁶ mm⁴. Từ D = kᵦEᵦIᵦ + 0,7EₛIₛ được D ≈ 2,54 × 10¹³ N·mm².",
+                "Ncr = π²D/3.500² ≈ 20.477 kN. Suy ra η = 1/(1 − 2.200/20.477) ≈ 1,12 và M* = 2.200 × 1,12 × 0,015 ≈ 37,0 kN·m.",
+                "Trên hình, kẻ đường ngang N = 2.200 kN cắt đoạn 0–1. Nội suy Mgh = 139,2 × (2.504,2 − 2.200)/(2.504,2 − 1.641,2) ≈ 49,1 kN·m. Chấm điểm (37,0; 2.200) trên cùng đường ngang. Vì 37,0 < 49,1, điểm nằm trong đường bao và cột đạt theo phép kiểm tra của đề."
+              ]
+            }
+          ]
+        }
       ]
     }
-  },
-  "soil": []
+  ]
 };
