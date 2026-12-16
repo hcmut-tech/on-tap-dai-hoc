@@ -6,7 +6,8 @@
     main.innerHTML = "<h1>Chưa mở được ngân hàng câu hỏi</h1><p>Hãy mở lại trang từ thư mục chứa đầy đủ các tệp của web.</p>";
     return;
   }
-  const {chapters, questions, cases, exercises} = bank;
+  const {chapters, cases, exercises} = bank;
+  const questions = [...bank.questions, ...(window.STUDY_UPDATES?.soil ?? [])];
   const questionById = new Map(questions.map(question => [question.id, question]));
   const caseById = new Map(cases.map(scenario => [scenario.id, scenario]));
   const chapterById = new Map(chapters.map(chapter => [chapter.id, chapter]));
@@ -224,7 +225,7 @@
   }
   const answerDetails = q => {
     const text = escape(q.explanation || "Xem đáp án và lời giải trong tài liệu gốc của chương.");
-    return `<p>${text}</p>${source(q.chapter,q.page)}`;
+    return `<p>${text}</p>${q.page ? source(q.chapter,q.page) : ""}`;
   };
   function quiz() {
     const s = state.session;
